@@ -1,0 +1,308 @@
+.lf-app {
+  width: 100%;
+}
+
+.lf-section-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.lf-section-heading h2 {
+  margin: 0 0 6px;
+  font-size: 1.7rem;
+  color: #0f172a;
+}
+
+.lf-section-heading p {
+  margin: 0;
+  color: #64748b;
+}
+
+.lf-count-card {
+  min-width: 110px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1d4ed8;
+  border-radius: 18px;
+  padding: 14px;
+  text-align: center;
+}
+
+.lf-count-card span {
+  display: block;
+  font-size: 1.7rem;
+  font-weight: 800;
+}
+
+.lf-count-card small {
+  font-weight: 700;
+}
+
+.lf-controls {
+  display: grid;
+  grid-template-columns: 1fr 180px 180px;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.lf-controls input,
+.lf-controls select,
+.lf-form input,
+.lf-form select,
+.lf-form textarea {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 12px 14px;
+  font: inherit;
+  outline: none;
+  background: white;
+}
+
+.lf-controls input:focus,
+.lf-controls select:focus,
+.lf-form input:focus,
+.lf-form select:focus,
+.lf-form textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+.lf-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 18px;
+}
+
+.lf-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 22px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.lf-card-image-wrap {
+  position: relative;
+  height: 190px;
+  background: #e2e8f0;
+}
+
+.lf-card-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lf-placeholder-image {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  color: #64748b;
+  font-weight: 800;
+}
+
+.lf-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  color: white;
+  font-weight: 800;
+  font-size: 0.8rem;
+}
+
+.lf-badge-lost {
+  background: #dc2626;
+}
+
+.lf-badge-found {
+  background: #16a34a;
+}
+
+.lf-card-body {
+  padding: 18px;
+}
+
+.lf-card-title-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.lf-card-title-row h3 {
+  margin: 0;
+  color: #0f172a;
+}
+
+.lf-status {
+  padding: 5px 9px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.lf-status-open {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.lf-status-claimed {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.lf-description {
+  color: #475569;
+  line-height: 1.6;
+  margin: 12px 0;
+}
+
+.lf-info-list {
+  display: grid;
+  gap: 5px;
+  color: #334155;
+  font-size: 0.92rem;
+}
+
+.lf-info-list p {
+  margin: 0;
+}
+
+.lf-card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.lf-btn,
+.lf-submit-btn {
+  border: none;
+  border-radius: 12px;
+  padding: 10px 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.lf-btn:hover,
+.lf-submit-btn:hover {
+  transform: translateY(-1px);
+}
+
+.lf-btn-success {
+  background: #16a34a;
+  color: white;
+}
+
+.lf-btn-secondary {
+  background: #475569;
+  color: white;
+}
+
+.lf-btn-danger {
+  background: #dc2626;
+  color: white;
+}
+
+.lf-empty-state {
+  border: 2px dashed #cbd5e1;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  color: #64748b;
+}
+
+.lf-empty-state h3 {
+  color: #0f172a;
+  margin: 0 0 8px;
+}
+
+.lf-form {
+  max-width: 850px;
+}
+
+.lf-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.lf-form label {
+  display: grid;
+  gap: 7px;
+  font-weight: 800;
+  color: #334155;
+}
+
+.lf-full {
+  grid-column: 1 / -1;
+}
+
+.lf-form-message {
+  margin: 16px 0;
+  font-weight: 800;
+  color: #2563eb;
+}
+
+.lf-submit-btn {
+  background: #2563eb;
+  color: white;
+  padding: 13px 20px;
+}
+
+.lf-submit-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.lf-table-wrap {
+  overflow-x: auto;
+}
+
+.lf-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 760px;
+}
+
+.lf-table th,
+.lf-table td {
+  padding: 13px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+}
+
+.lf-table th {
+  background: #f8fafc;
+  color: #334155;
+}
+
+@media (max-width: 760px) {
+  .lf-section-heading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .lf-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .lf-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lf-card-actions {
+    flex-direction: column;
+  }
+
+  .lf-btn {
+    width: 100%;
+  }
+}

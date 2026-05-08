@@ -1,0 +1,126 @@
+.vpp-page {
+  min-height: 100vh;
+  padding: 24px;
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+.vpp-page-header {
+  background: linear-gradient(135deg, #f97316, #7c2d12);
+  color: white;
+  border-radius: 24px;
+  padding: 32px;
+  margin-bottom: 20px;
+  box-shadow: 0 16px 35px rgba(124, 45, 18, 0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.vpp-page-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  opacity: 0.8;
+  margin-bottom: 8px;
+}
+
+.vpp-page-header h1 {
+  margin: 0 0 10px;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+}
+
+.vpp-page-header p {
+  max-width: 760px;
+  margin: 0;
+  line-height: 1.7;
+  opacity: 0.92;
+}
+
+.vpp-back-link {
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.16);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-weight: 800;
+  white-space: nowrap;
+  transition: 0.2s ease;
+}
+
+.vpp-back-link:hover {
+  background: white;
+  color: #f97316;
+  transform: translateY(-2px);
+}
+
+.vpp-page-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.vpp-page-tab {
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: white;
+  color: #334155;
+  font-weight: 700;
+  border: 1px solid #e2e8f0;
+  transition: 0.2s ease;
+}
+
+.vpp-page-tab:hover {
+  transform: translateY(-2px);
+  border-color: #f97316;
+  color: #f97316;
+}
+
+.vpp-page-tab.active {
+  background: #f97316;
+  color: white;
+  border-color: #f97316;
+}
+
+.vpp-page-content {
+  background: white;
+  border-radius: 24px;
+  padding: 24px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+@media (max-width: 700px) {
+  .vpp-page {
+    padding: 14px;
+  }
+
+  .vpp-page-header {
+    padding: 24px;
+    border-radius: 18px;
+    flex-direction: column;
+  }
+
+  .vpp-back-link {
+    width: fit-content;
+  }
+
+  .vpp-page-content {
+    padding: 16px;
+    border-radius: 18px;
+  }
+
+  .vpp-page-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .vpp-page-tab {
+    text-align: center;
+  }
+}

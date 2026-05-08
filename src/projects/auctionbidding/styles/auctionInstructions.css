@@ -1,0 +1,48 @@
+.abi-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 20px;
+  color: #222;
+  line-height: 1.6;
+}
+
+.abi-header {
+  background: #d97706;
+  color: #fff;
+  padding: 32px;
+  border-radius: 16px;
+  margin-bottom: 24px;
+}
+
+.abi-header h1 {
+  margin: 0 0 10px;
+  font-size: 32px;
+}
+
+.abi-header p {
+  margin: 4px 0;
+  color: #fef3c7;
+}
+
+.abi-card {
+  background: #fff;
+  padding: 24px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
+
+.abi-card h2 {
+  margin-top: 0;
+  color: #111827;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 8px;
+}
+
+.abi-note {
+  background: #fffbeb;
+  border-left: 5px solid #d97706;
+  padding: 14px;
+  border-radius: 8px;
+  margin-top: 12px;
+}

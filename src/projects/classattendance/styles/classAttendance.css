@@ -1,0 +1,305 @@
+.ca-app {
+  width: 100%;
+}
+
+.ca-section-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.ca-section-heading h2 {
+  margin: 0 0 6px;
+  font-size: 1.7rem;
+  color: #0f172a;
+}
+
+.ca-section-heading p {
+  margin: 0;
+  color: #64748b;
+}
+
+.ca-count-card {
+  min-width: 110px;
+  background: #f3e8ff;
+  border: 1px solid #d8b4fe;
+  color: #7e22ce;
+  border-radius: 18px;
+  padding: 14px;
+  text-align: center;
+}
+
+.ca-count-card span {
+  display: block;
+  font-size: 1.7rem;
+  font-weight: 800;
+}
+
+.ca-count-card small {
+  font-weight: 700;
+}
+
+.ca-form {
+  margin-bottom: 22px;
+}
+
+.ca-form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.ca-form label {
+  display: grid;
+  gap: 7px;
+  font-weight: 800;
+  color: #334155;
+}
+
+.ca-form input,
+.ca-controls input,
+.ca-controls select,
+.ca-attendance-card input {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 12px 14px;
+  font: inherit;
+  outline: none;
+  background: white;
+}
+
+.ca-form input:focus,
+.ca-controls input:focus,
+.ca-controls select:focus,
+.ca-attendance-card input:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.12);
+}
+
+.ca-form-message {
+  margin: 14px 0;
+  font-weight: 800;
+  color: #7c3aed;
+}
+
+.ca-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.ca-submit-btn,
+.ca-btn {
+  border: none;
+  border-radius: 12px;
+  padding: 11px 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.ca-submit-btn {
+  background: #7c3aed;
+  color: white;
+}
+
+.ca-btn-secondary {
+  background: #475569;
+  color: white;
+}
+
+.ca-btn-danger {
+  background: #dc2626;
+  color: white;
+}
+
+.ca-submit-btn:hover,
+.ca-btn:hover {
+  transform: translateY(-1px);
+}
+
+.ca-controls {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.ca-attendance-controls {
+  grid-template-columns: 180px 1fr 180px 180px;
+}
+
+.ca-history-controls {
+  grid-template-columns: 220px 220px;
+}
+
+.ca-table-wrap {
+  overflow-x: auto;
+}
+
+.ca-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 780px;
+}
+
+.ca-table th,
+.ca-table td {
+  padding: 13px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+}
+
+.ca-table th {
+  background: #f8fafc;
+  color: #334155;
+}
+
+.ca-action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ca-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.ca-summary-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 18px;
+  text-align: center;
+}
+
+.ca-summary-card span {
+  display: block;
+  font-size: 2rem;
+  font-weight: 900;
+  color: #7c3aed;
+}
+
+.ca-summary-card small {
+  color: #475569;
+  font-weight: 800;
+}
+
+.ca-attendance-list {
+  display: grid;
+  gap: 14px;
+}
+
+.ca-attendance-card {
+  display: grid;
+  grid-template-columns: 1.1fr 1.7fr 1fr;
+  gap: 14px;
+  align-items: center;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 16px;
+  background: white;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+.ca-attendance-card h3 {
+  margin: 0 0 4px;
+  color: #0f172a;
+}
+
+.ca-attendance-card p {
+  margin: 0;
+  color: #64748b;
+}
+
+.ca-status-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.ca-status-btn {
+  border: 1px solid #cbd5e1;
+  background: white;
+  color: #475569;
+  padding: 10px;
+  border-radius: 999px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.ca-status-btn.active {
+  background: #7c3aed;
+  border-color: #7c3aed;
+  color: white;
+}
+
+.ca-empty-state {
+  border: 2px dashed #cbd5e1;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  color: #64748b;
+}
+
+.ca-empty-state h3 {
+  margin: 0 0 8px;
+  color: #0f172a;
+}
+
+.ca-status-pill {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 0.82rem;
+}
+
+.ca-status-pill.present {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.ca-status-pill.absent {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.ca-status-pill.late {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.ca-status-pill.excused {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+@media (max-width: 950px) {
+  .ca-form-grid,
+  .ca-attendance-controls,
+  .ca-history-controls,
+  .ca-attendance-card {
+    grid-template-columns: 1fr;
+  }
+
+  .ca-summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ca-section-heading {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ca-status-buttons {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

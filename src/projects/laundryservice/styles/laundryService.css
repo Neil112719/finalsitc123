@@ -1,0 +1,394 @@
+.ls-app {
+  width: 100%;
+}
+
+.ls-section-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.ls-section-heading h2 {
+  margin: 0 0 6px;
+  font-size: 1.7rem;
+  color: #0f172a;
+}
+
+.ls-section-heading p {
+  margin: 0;
+  color: #64748b;
+}
+
+.ls-count-card {
+  min-width: 110px;
+  background: #cffafe;
+  border: 1px solid #67e8f9;
+  color: #0e7490;
+  border-radius: 18px;
+  padding: 14px;
+  text-align: center;
+}
+
+.ls-count-card span {
+  display: block;
+  font-size: 1.7rem;
+  font-weight: 800;
+}
+
+.ls-count-card small {
+  font-weight: 700;
+}
+
+.ls-form {
+  max-width: 900px;
+}
+
+.ls-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.ls-form label {
+  display: grid;
+  gap: 7px;
+  font-weight: 800;
+  color: #334155;
+}
+
+.ls-full {
+  grid-column: 1 / -1;
+}
+
+.ls-form input,
+.ls-form select,
+.ls-form textarea,
+.ls-controls input,
+.ls-controls select {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 12px 14px;
+  font: inherit;
+  outline: none;
+  background: white;
+}
+
+.ls-form input:focus,
+.ls-form select:focus,
+.ls-form textarea:focus,
+.ls-controls input:focus,
+.ls-controls select:focus {
+  border-color: #0891b2;
+  box-shadow: 0 0 0 4px rgba(8, 145, 178, 0.12);
+}
+
+.ls-total-box {
+  margin-top: 14px;
+  background: #ecfeff;
+  border: 1px solid #67e8f9;
+  color: #155e75;
+  border-radius: 16px;
+  padding: 16px;
+  font-weight: 800;
+}
+
+.ls-total-box strong {
+  font-size: 1.4rem;
+}
+
+.ls-form-message {
+  margin: 14px 0;
+  font-weight: 800;
+  color: #0891b2;
+}
+
+.ls-receipt {
+  margin-top: 14px;
+  background: #ecfeff;
+  border: 1px solid #67e8f9;
+  border-radius: 16px;
+  padding: 16px;
+  display: grid;
+  gap: 4px;
+}
+
+.ls-receipt span {
+  color: #475569;
+  font-weight: 700;
+}
+
+.ls-receipt strong {
+  color: #0891b2;
+  font-size: 1.6rem;
+}
+
+.ls-submit-btn,
+.ls-btn {
+  border: none;
+  border-radius: 12px;
+  padding: 11px 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.ls-submit-btn {
+  background: #0891b2;
+  color: white;
+  margin-top: 14px;
+}
+
+.ls-submit-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.ls-submit-btn:hover,
+.ls-btn:hover {
+  transform: translateY(-1px);
+}
+
+.ls-controls {
+  display: grid;
+  grid-template-columns: 1fr 190px 190px;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.ls-history-controls {
+  grid-template-columns: 220px 220px;
+}
+
+.ls-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.ls-summary-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 18px;
+  text-align: center;
+}
+
+.ls-summary-card span {
+  display: block;
+  font-size: 2rem;
+  font-weight: 900;
+  color: #0891b2;
+}
+
+.ls-summary-card small {
+  color: #475569;
+  font-weight: 800;
+}
+
+.ls-empty-state {
+  border: 2px dashed #cbd5e1;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  color: #64748b;
+}
+
+.ls-empty-state h3 {
+  margin: 0 0 8px;
+  color: #0f172a;
+}
+
+.ls-order-list {
+  display: grid;
+  gap: 18px;
+}
+
+.ls-order-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 22px;
+  padding: 20px;
+  background: white;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.ls-order-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.ls-order-code {
+  display: inline-block;
+  background: #cffafe;
+  color: #0e7490;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.ls-order-card h3 {
+  margin: 0 0 8px;
+  color: #0f172a;
+}
+
+.ls-order-card p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.ls-badge-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+.ls-status,
+.ls-paid {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 900;
+  font-size: 0.78rem;
+  white-space: nowrap;
+}
+
+.ls-status.received {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.ls-status.washing {
+  background: #cffafe;
+  color: #0e7490;
+}
+
+.ls-status.drying {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.ls-status.ready {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.ls-status.claimed {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.ls-status.cancelled {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.ls-paid.paid {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.ls-paid.unpaid {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.ls-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px 14px;
+  margin: 18px 0;
+  padding: 16px;
+  background: #f8fafc;
+  border-radius: 16px;
+}
+
+.ls-info-grid p {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.ls-action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ls-btn-status {
+  background: #0891b2;
+  color: white;
+}
+
+.ls-btn-paid {
+  background: #16a34a;
+  color: white;
+}
+
+.ls-btn-unpaid {
+  background: #dc2626;
+  color: white;
+}
+
+.ls-btn-danger {
+  background: #dc2626;
+  color: white;
+}
+
+.ls-table-wrap {
+  overflow-x: auto;
+}
+
+.ls-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1100px;
+}
+
+.ls-table th,
+.ls-table td {
+  padding: 13px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  vertical-align: top;
+}
+
+.ls-table th {
+  background: #f8fafc;
+  color: #334155;
+}
+
+@media (max-width: 900px) {
+  .ls-section-heading,
+  .ls-order-top {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ls-form-grid,
+  .ls-controls,
+  .ls-history-controls,
+  .ls-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ls-summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ls-badge-stack {
+    align-items: flex-start;
+  }
+
+  .ls-btn,
+  .ls-submit-btn {
+    width: 100%;
+  }
+}

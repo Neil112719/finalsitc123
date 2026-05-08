@@ -1,0 +1,363 @@
+.eb-app {
+  width: 100%;
+}
+
+.eb-section-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.eb-section-heading h2 {
+  margin: 0 0 6px;
+  font-size: 1.7rem;
+  color: #0f172a;
+}
+
+.eb-section-heading p {
+  margin: 0;
+  color: #64748b;
+}
+
+.eb-count-card {
+  min-width: 110px;
+  background: #e0e7ff;
+  border: 1px solid #c7d2fe;
+  color: #4f46e5;
+  border-radius: 18px;
+  padding: 14px;
+  text-align: center;
+}
+
+.eb-count-card span {
+  display: block;
+  font-size: 1.7rem;
+  font-weight: 800;
+}
+
+.eb-count-card small {
+  font-weight: 700;
+}
+
+.eb-form {
+  margin-bottom: 22px;
+}
+
+.eb-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.eb-form label {
+  display: grid;
+  gap: 7px;
+  font-weight: 800;
+  color: #334155;
+}
+
+.eb-full {
+  grid-column: 1 / -1;
+}
+
+.eb-form input,
+.eb-form select,
+.eb-form textarea,
+.eb-controls input,
+.eb-controls select {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 12px 14px;
+  font: inherit;
+  outline: none;
+  background: white;
+}
+
+.eb-form input:focus,
+.eb-form select:focus,
+.eb-form textarea:focus,
+.eb-controls input:focus,
+.eb-controls select:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.12);
+}
+
+.eb-form-message {
+  margin: 14px 0;
+  font-weight: 800;
+  color: #4f46e5;
+}
+
+.eb-submit-btn,
+.eb-btn {
+  border: none;
+  border-radius: 12px;
+  padding: 11px 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.eb-submit-btn {
+  background: #4f46e5;
+  color: white;
+  margin-top: 14px;
+}
+
+.eb-submit-btn:hover,
+.eb-btn:hover {
+  transform: translateY(-1px);
+}
+
+.eb-controls {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.eb-staff-controls {
+  grid-template-columns: 1fr 220px;
+}
+
+.eb-history-controls {
+  grid-template-columns: 220px;
+}
+
+.eb-equipment-grid,
+.eb-request-list {
+  display: grid;
+  gap: 18px;
+}
+
+.eb-equipment-card,
+.eb-request-card {
+  border: 1px solid #c7d2fe;
+  border-radius: 22px;
+  padding: 20px;
+  background: white;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.eb-equipment-top,
+.eb-request-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.eb-category,
+.eb-request-code {
+  display: inline-block;
+  background: #e0e7ff;
+  color: #4f46e5;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.eb-equipment-card h3,
+.eb-request-card h3 {
+  margin: 0 0 8px;
+  color: #0f172a;
+}
+
+.eb-equipment-card p,
+.eb-request-card p {
+  margin: 0;
+  color: #475569;
+}
+
+.eb-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px 14px;
+  margin: 18px 0;
+  padding: 16px;
+  background: #eef2ff;
+  border-radius: 16px;
+}
+
+.eb-info-grid p {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.eb-action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.eb-btn-status {
+  background: #4f46e5;
+  color: white;
+}
+
+.eb-btn-warning {
+  background: #ea580c;
+  color: white;
+}
+
+.eb-btn-secondary {
+  background: #475569;
+  color: white;
+}
+
+.eb-btn-danger {
+  background: #dc2626;
+  color: white;
+}
+
+.eb-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 900;
+  font-size: 0.78rem;
+  white-space: nowrap;
+}
+
+.eb-status.available,
+.eb-status.approved,
+.eb-status.returned {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.eb-status.pending,
+.eb-status.released {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.eb-status.unavailable,
+.eb-status.rejected,
+.eb-status.cancelled {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.eb-status.maintenance {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.eb-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.eb-summary-card {
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
+  border-radius: 18px;
+  padding: 18px;
+  text-align: center;
+}
+
+.eb-summary-card span {
+  display: block;
+  font-size: 2rem;
+  font-weight: 900;
+  color: #4f46e5;
+}
+
+.eb-summary-card small {
+  color: #475569;
+  font-weight: 800;
+}
+
+.eb-selected-equipment,
+.eb-receipt {
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
+  border-radius: 16px;
+  padding: 16px;
+  display: grid;
+  gap: 4px;
+  color: #3730a3;
+}
+
+.eb-receipt {
+  margin-top: 14px;
+}
+
+.eb-receipt span {
+  color: #475569;
+  font-weight: 700;
+}
+
+.eb-receipt strong {
+  color: #4f46e5;
+  font-size: 1.6rem;
+}
+
+.eb-empty-state {
+  border: 2px dashed #c7d2fe;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  color: #64748b;
+}
+
+.eb-empty-state h3 {
+  margin: 0 0 8px;
+  color: #0f172a;
+}
+
+.eb-table-wrap {
+  overflow-x: auto;
+}
+
+.eb-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1150px;
+}
+
+.eb-table th,
+.eb-table td {
+  padding: 13px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  vertical-align: top;
+}
+
+.eb-table th {
+  background: #eef2ff;
+  color: #3730a3;
+}
+
+@media (max-width: 900px) {
+  .eb-section-heading,
+  .eb-equipment-top,
+  .eb-request-top {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .eb-form-grid,
+  .eb-staff-controls,
+  .eb-history-controls,
+  .eb-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .eb-summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .eb-btn,
+  .eb-submit-btn {
+    width: 100%;
+  }
+}

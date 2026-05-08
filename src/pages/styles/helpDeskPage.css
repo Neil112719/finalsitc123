@@ -1,0 +1,126 @@
+.hdp-page {
+  min-height: 100vh;
+  padding: 24px;
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+.hdp-page-header {
+  background: linear-gradient(135deg, #0f766e, #134e4a);
+  color: white;
+  border-radius: 24px;
+  padding: 32px;
+  margin-bottom: 20px;
+  box-shadow: 0 16px 35px rgba(19, 78, 74, 0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.hdp-page-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  opacity: 0.8;
+  margin-bottom: 8px;
+}
+
+.hdp-page-header h1 {
+  margin: 0 0 10px;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+}
+
+.hdp-page-header p {
+  max-width: 760px;
+  margin: 0;
+  line-height: 1.7;
+  opacity: 0.92;
+}
+
+.hdp-back-link {
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.16);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-weight: 800;
+  white-space: nowrap;
+  transition: 0.2s ease;
+}
+
+.hdp-back-link:hover {
+  background: white;
+  color: #0f766e;
+  transform: translateY(-2px);
+}
+
+.hdp-page-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.hdp-page-tab {
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: white;
+  color: #334155;
+  font-weight: 700;
+  border: 1px solid #e2e8f0;
+  transition: 0.2s ease;
+}
+
+.hdp-page-tab:hover {
+  transform: translateY(-2px);
+  border-color: #0f766e;
+  color: #0f766e;
+}
+
+.hdp-page-tab.active {
+  background: #0f766e;
+  color: white;
+  border-color: #0f766e;
+}
+
+.hdp-page-content {
+  background: white;
+  border-radius: 24px;
+  padding: 24px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+@media (max-width: 700px) {
+  .hdp-page {
+    padding: 14px;
+  }
+
+  .hdp-page-header {
+    padding: 24px;
+    border-radius: 18px;
+    flex-direction: column;
+  }
+
+  .hdp-back-link {
+    width: fit-content;
+  }
+
+  .hdp-page-content {
+    padding: 16px;
+    border-radius: 18px;
+  }
+
+  .hdp-page-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hdp-page-tab {
+    text-align: center;
+  }
+}

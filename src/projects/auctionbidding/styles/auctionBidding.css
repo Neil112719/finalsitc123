@@ -1,0 +1,362 @@
+.ab-app {
+  width: 100%;
+}
+
+.ab-section-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.ab-section-heading h2 {
+  margin: 0 0 6px;
+  font-size: 1.7rem;
+  color: #0f172a;
+}
+
+.ab-section-heading p {
+  margin: 0;
+  color: #64748b;
+}
+
+.ab-count-card {
+  min-width: 110px;
+  background: #fef3c7;
+  border: 1px solid #fde68a;
+  color: #d97706;
+  border-radius: 18px;
+  padding: 14px;
+  text-align: center;
+}
+
+.ab-count-card span {
+  display: block;
+  font-size: 1.7rem;
+  font-weight: 800;
+}
+
+.ab-count-card small {
+  font-weight: 700;
+}
+
+.ab-form {
+  margin-bottom: 22px;
+}
+
+.ab-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.ab-form label {
+  display: grid;
+  gap: 7px;
+  font-weight: 800;
+  color: #334155;
+}
+
+.ab-full {
+  grid-column: 1 / -1;
+}
+
+.ab-form input,
+.ab-form select,
+.ab-form textarea,
+.ab-controls input,
+.ab-controls select,
+.ab-bid-form input {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 12px 14px;
+  font: inherit;
+  outline: none;
+  background: white;
+}
+
+.ab-form input:focus,
+.ab-form select:focus,
+.ab-form textarea:focus,
+.ab-controls input:focus,
+.ab-controls select:focus,
+.ab-bid-form input:focus {
+  border-color: #d97706;
+  box-shadow: 0 0 0 4px rgba(217, 119, 6, 0.12);
+}
+
+.ab-form-message {
+  margin: 14px 0;
+  font-weight: 800;
+  color: #d97706;
+}
+
+.ab-submit-btn,
+.ab-btn {
+  border: none;
+  border-radius: 12px;
+  padding: 11px 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.ab-submit-btn {
+  background: #d97706;
+  color: white;
+  margin-top: 14px;
+}
+
+.ab-submit-btn:hover,
+.ab-btn:hover {
+  transform: translateY(-1px);
+}
+
+.ab-controls {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.ab-board-controls,
+.ab-staff-controls {
+  grid-template-columns: 1fr 220px;
+}
+
+.ab-history-controls {
+  grid-template-columns: 220px;
+}
+
+.ab-auction-list {
+  display: grid;
+  gap: 18px;
+}
+
+.ab-auction-card {
+  border: 1px solid #fde68a;
+  border-radius: 22px;
+  padding: 20px;
+  background: white;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.ab-auction-image {
+  width: 100%;
+  max-height: 260px;
+  object-fit: cover;
+  border-radius: 18px;
+  margin-bottom: 16px;
+  background: #f8fafc;
+}
+
+.ab-auction-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.ab-auction-code {
+  display: inline-block;
+  background: #fef3c7;
+  color: #d97706;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.ab-auction-card h3 {
+  margin: 0 0 8px;
+  color: #0f172a;
+}
+
+.ab-auction-card p {
+  margin: 0;
+  color: #475569;
+}
+
+.ab-description {
+  margin-top: 14px !important;
+  line-height: 1.7;
+}
+
+.ab-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px 14px;
+  margin: 18px 0;
+  padding: 16px;
+  background: #fffbeb;
+  border-radius: 16px;
+}
+
+.ab-info-grid p {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.ab-bid-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 150px;
+  gap: 10px;
+  align-items: start;
+}
+
+.ab-action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ab-btn-status {
+  background: #d97706;
+  color: white;
+}
+
+.ab-btn-danger {
+  background: #dc2626;
+  color: white;
+}
+
+.ab-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 900;
+  font-size: 0.78rem;
+  white-space: nowrap;
+}
+
+.ab-status.active {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.ab-status.closed {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.ab-status.awarded {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.ab-status.cancelled {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.ab-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.ab-summary-card {
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: 18px;
+  padding: 18px;
+  text-align: center;
+}
+
+.ab-summary-card span {
+  display: block;
+  font-size: 2rem;
+  font-weight: 900;
+  color: #d97706;
+}
+
+.ab-summary-card small {
+  color: #475569;
+  font-weight: 800;
+}
+
+.ab-receipt {
+  margin-top: 14px;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: 16px;
+  padding: 16px;
+  display: grid;
+  gap: 4px;
+}
+
+.ab-receipt span {
+  color: #475569;
+  font-weight: 700;
+}
+
+.ab-receipt strong {
+  color: #d97706;
+  font-size: 1.6rem;
+}
+
+.ab-empty-state {
+  border: 2px dashed #fde68a;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  color: #64748b;
+}
+
+.ab-empty-state h3 {
+  margin: 0 0 8px;
+  color: #0f172a;
+}
+
+.ab-table-wrap {
+  overflow-x: auto;
+}
+
+.ab-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1150px;
+}
+
+.ab-table th,
+.ab-table td {
+  padding: 13px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  vertical-align: top;
+}
+
+.ab-table th {
+  background: #fffbeb;
+  color: #92400e;
+}
+
+@media (max-width: 900px) {
+  .ab-section-heading,
+  .ab-auction-top {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ab-form-grid,
+  .ab-board-controls,
+  .ab-staff-controls,
+  .ab-history-controls,
+  .ab-info-grid,
+  .ab-bid-form {
+    grid-template-columns: 1fr;
+  }
+
+  .ab-summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ab-btn,
+  .ab-submit-btn {
+    width: 100%;
+  }
+}

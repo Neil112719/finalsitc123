@@ -1,0 +1,126 @@
+.rsp-page {
+  min-height: 100vh;
+  padding: 24px;
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+.rsp-page-header {
+  background: linear-gradient(135deg, #334155, #0f172a);
+  color: white;
+  border-radius: 24px;
+  padding: 32px;
+  margin-bottom: 20px;
+  box-shadow: 0 16px 35px rgba(15, 23, 42, 0.22);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.rsp-page-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  opacity: 0.85;
+  margin-bottom: 8px;
+}
+
+.rsp-page-header h1 {
+  margin: 0 0 10px;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+}
+
+.rsp-page-header p {
+  max-width: 760px;
+  margin: 0;
+  line-height: 1.7;
+  opacity: 0.94;
+}
+
+.rsp-back-link {
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.16);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-weight: 800;
+  white-space: nowrap;
+  transition: 0.2s ease;
+}
+
+.rsp-back-link:hover {
+  background: white;
+  color: #334155;
+  transform: translateY(-2px);
+}
+
+.rsp-page-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.rsp-page-tab {
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: white;
+  color: #334155;
+  font-weight: 700;
+  border: 1px solid #cbd5e1;
+  transition: 0.2s ease;
+}
+
+.rsp-page-tab:hover {
+  transform: translateY(-2px);
+  border-color: #334155;
+  color: #334155;
+}
+
+.rsp-page-tab.active {
+  background: #334155;
+  color: white;
+  border-color: #334155;
+}
+
+.rsp-page-content {
+  background: white;
+  border-radius: 24px;
+  padding: 24px;
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+@media (max-width: 700px) {
+  .rsp-page {
+    padding: 14px;
+  }
+
+  .rsp-page-header {
+    padding: 24px;
+    border-radius: 18px;
+    flex-direction: column;
+  }
+
+  .rsp-back-link {
+    width: fit-content;
+  }
+
+  .rsp-page-content {
+    padding: 16px;
+    border-radius: 18px;
+  }
+
+  .rsp-page-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .rsp-page-tab {
+    text-align: center;
+  }
+}

@@ -1,0 +1,405 @@
+.rs-app {
+  width: 100%;
+}
+
+.rs-section-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.rs-section-heading h2 {
+  margin: 0 0 6px;
+  font-size: 1.7rem;
+  color: #0f172a;
+}
+
+.rs-section-heading p {
+  margin: 0;
+  color: #64748b;
+}
+
+.rs-count-card {
+  min-width: 110px;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  border-radius: 18px;
+  padding: 14px;
+  text-align: center;
+}
+
+.rs-count-card span {
+  display: block;
+  font-size: 1.7rem;
+  font-weight: 800;
+}
+
+.rs-count-card small {
+  font-weight: 700;
+}
+
+.rs-form {
+  margin-bottom: 22px;
+}
+
+.rs-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.rs-form label {
+  display: grid;
+  gap: 7px;
+  font-weight: 800;
+  color: #334155;
+}
+
+.rs-full {
+  grid-column: 1 / -1;
+}
+
+.rs-form input,
+.rs-form select,
+.rs-form textarea,
+.rs-controls input,
+.rs-controls select,
+.rs-track-form input {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 12px 14px;
+  font: inherit;
+  outline: none;
+  background: white;
+}
+
+.rs-form input:focus,
+.rs-form select:focus,
+.rs-form textarea:focus,
+.rs-controls input:focus,
+.rs-controls select:focus,
+.rs-track-form input:focus {
+  border-color: #334155;
+  box-shadow: 0 0 0 4px rgba(51, 65, 85, 0.12);
+}
+
+.rs-form-message {
+  margin: 14px 0;
+  font-weight: 800;
+  color: #334155;
+}
+
+.rs-submit-btn,
+.rs-btn {
+  border: none;
+  border-radius: 12px;
+  padding: 11px 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.rs-submit-btn {
+  background: #334155;
+  color: white;
+  margin-top: 14px;
+}
+
+.rs-submit-btn:hover,
+.rs-btn:hover {
+  transform: translateY(-1px);
+}
+
+.rs-controls {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.rs-staff-controls {
+  grid-template-columns: 1fr 240px;
+}
+
+.rs-history-controls {
+  grid-template-columns: 240px;
+}
+
+.rs-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.rs-summary-card {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 18px;
+  padding: 18px;
+  text-align: center;
+}
+
+.rs-summary-card span {
+  display: block;
+  font-size: 2rem;
+  font-weight: 900;
+  color: #334155;
+}
+
+.rs-summary-card small {
+  color: #475569;
+  font-weight: 800;
+}
+
+.rs-repair-list {
+  display: grid;
+  gap: 18px;
+}
+
+.rs-repair-card,
+.rs-track-card {
+  border: 1px solid #cbd5e1;
+  border-radius: 22px;
+  padding: 20px;
+  background: white;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.rs-repair-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.rs-ticket-code {
+  display: inline-block;
+  background: #f1f5f9;
+  color: #334155;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.rs-repair-card h3,
+.rs-track-card h3 {
+  margin: 0 0 8px;
+  color: #0f172a;
+}
+
+.rs-repair-card p,
+.rs-track-card p {
+  margin: 0;
+  color: #475569;
+}
+
+.rs-message-box {
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 16px;
+  margin: 18px 0;
+}
+
+.rs-message-box p {
+  margin-top: 8px;
+  line-height: 1.6;
+}
+
+.rs-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px 14px;
+  margin: 18px 0;
+  padding: 16px;
+  background: #f8fafc;
+  border-radius: 16px;
+}
+
+.rs-info-grid p {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.rs-action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.rs-btn-status {
+  background: #334155;
+  color: white;
+}
+
+.rs-btn-danger {
+  background: #dc2626;
+  color: white;
+}
+
+.rs-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 900;
+  font-size: 0.78rem;
+  white-space: nowrap;
+}
+
+.rs-status.pending {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.rs-status.diagnosed {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.rs-status.waiting-for-parts {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.rs-status.in-repair {
+  background: #e0e7ff;
+  color: #4338ca;
+}
+
+.rs-status.ready-for-pickup {
+  background: #ccfbf1;
+  color: #0f766e;
+}
+
+.rs-status.completed {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.rs-status.cancelled {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.rs-receipt {
+  margin-top: 14px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 16px;
+  padding: 16px;
+  display: grid;
+  gap: 4px;
+}
+
+.rs-receipt span {
+  color: #475569;
+  font-weight: 700;
+}
+
+.rs-receipt strong {
+  color: #334155;
+  font-size: 1.6rem;
+}
+
+.rs-receipt small {
+  color: #64748b;
+}
+
+.rs-track-form {
+  display: grid;
+  grid-template-columns: 1fr 160px;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.rs-progress {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  margin: 18px 0;
+}
+
+.rs-progress-step {
+  background: #f1f5f9;
+  color: #64748b;
+  border-radius: 999px;
+  padding: 10px;
+  text-align: center;
+  font-weight: 800;
+}
+
+.rs-progress-step.active {
+  background: #334155;
+  color: white;
+}
+
+.rs-empty-state {
+  border: 2px dashed #cbd5e1;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  color: #64748b;
+}
+
+.rs-empty-state h3 {
+  margin: 0 0 8px;
+  color: #0f172a;
+}
+
+.rs-table-wrap {
+  overflow-x: auto;
+}
+
+.rs-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1150px;
+}
+
+.rs-table th,
+.rs-table td {
+  padding: 13px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  vertical-align: top;
+}
+
+.rs-table th {
+  background: #f8fafc;
+  color: #334155;
+}
+
+@media (max-width: 900px) {
+  .rs-section-heading,
+  .rs-repair-top {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .rs-form-grid,
+  .rs-staff-controls,
+  .rs-history-controls,
+  .rs-info-grid,
+  .rs-track-form {
+    grid-template-columns: 1fr;
+  }
+
+  .rs-summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .rs-progress {
+    grid-template-columns: 1fr;
+  }
+
+  .rs-btn,
+  .rs-submit-btn {
+    width: 100%;
+  }
+}

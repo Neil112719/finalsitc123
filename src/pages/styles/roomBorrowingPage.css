@@ -1,0 +1,126 @@
+.rbp-page {
+  min-height: 100vh;
+  padding: 24px;
+  background: #eff6ff;
+  color: #1e293b;
+}
+
+.rbp-page-header {
+  background: linear-gradient(135deg, #2563eb, #1e3a8a);
+  color: white;
+  border-radius: 24px;
+  padding: 32px;
+  margin-bottom: 20px;
+  box-shadow: 0 16px 35px rgba(30, 58, 138, 0.22);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.rbp-page-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  opacity: 0.85;
+  margin-bottom: 8px;
+}
+
+.rbp-page-header h1 {
+  margin: 0 0 10px;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+}
+
+.rbp-page-header p {
+  max-width: 760px;
+  margin: 0;
+  line-height: 1.7;
+  opacity: 0.94;
+}
+
+.rbp-back-link {
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.16);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-weight: 800;
+  white-space: nowrap;
+  transition: 0.2s ease;
+}
+
+.rbp-back-link:hover {
+  background: white;
+  color: #2563eb;
+  transform: translateY(-2px);
+}
+
+.rbp-page-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.rbp-page-tab {
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: white;
+  color: #334155;
+  font-weight: 700;
+  border: 1px solid #bfdbfe;
+  transition: 0.2s ease;
+}
+
+.rbp-page-tab:hover {
+  transform: translateY(-2px);
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+.rbp-page-tab.active {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
+.rbp-page-content {
+  background: white;
+  border-radius: 24px;
+  padding: 24px;
+  border: 1px solid #bfdbfe;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+@media (max-width: 700px) {
+  .rbp-page {
+    padding: 14px;
+  }
+
+  .rbp-page-header {
+    padding: 24px;
+    border-radius: 18px;
+    flex-direction: column;
+  }
+
+  .rbp-back-link {
+    width: fit-content;
+  }
+
+  .rbp-page-content {
+    padding: 16px;
+    border-radius: 18px;
+  }
+
+  .rbp-page-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .rbp-page-tab {
+    text-align: center;
+  }
+}

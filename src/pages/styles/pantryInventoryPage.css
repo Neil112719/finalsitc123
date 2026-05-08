@@ -1,0 +1,126 @@
+.pip-page {
+  min-height: 100vh;
+  padding: 24px;
+  background: #ecfdf5;
+  color: #1e293b;
+}
+
+.pip-page-header {
+  background: linear-gradient(135deg, #059669, #064e3b);
+  color: white;
+  border-radius: 24px;
+  padding: 32px;
+  margin-bottom: 20px;
+  box-shadow: 0 16px 35px rgba(6, 78, 59, 0.22);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.pip-page-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  opacity: 0.85;
+  margin-bottom: 8px;
+}
+
+.pip-page-header h1 {
+  margin: 0 0 10px;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+}
+
+.pip-page-header p {
+  max-width: 760px;
+  margin: 0;
+  line-height: 1.7;
+  opacity: 0.94;
+}
+
+.pip-back-link {
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.16);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-weight: 800;
+  white-space: nowrap;
+  transition: 0.2s ease;
+}
+
+.pip-back-link:hover {
+  background: white;
+  color: #059669;
+  transform: translateY(-2px);
+}
+
+.pip-page-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.pip-page-tab {
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: white;
+  color: #334155;
+  font-weight: 700;
+  border: 1px solid #a7f3d0;
+  transition: 0.2s ease;
+}
+
+.pip-page-tab:hover {
+  transform: translateY(-2px);
+  border-color: #059669;
+  color: #059669;
+}
+
+.pip-page-tab.active {
+  background: #059669;
+  color: white;
+  border-color: #059669;
+}
+
+.pip-page-content {
+  background: white;
+  border-radius: 24px;
+  padding: 24px;
+  border: 1px solid #a7f3d0;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+@media (max-width: 700px) {
+  .pip-page {
+    padding: 14px;
+  }
+
+  .pip-page-header {
+    padding: 24px;
+    border-radius: 18px;
+    flex-direction: column;
+  }
+
+  .pip-back-link {
+    width: fit-content;
+  }
+
+  .pip-page-content {
+    padding: 16px;
+    border-radius: 18px;
+  }
+
+  .pip-page-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .pip-page-tab {
+    text-align: center;
+  }
+}

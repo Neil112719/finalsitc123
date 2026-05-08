@@ -1,0 +1,404 @@
+.library-page {
+  min-height: 100vh;
+  background: #f3faf7;
+}
+
+.library-main-header {
+  background: #047857;
+  color: white;
+  padding: 24px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.library-main-header h1 {
+  margin: 0 0 6px;
+}
+
+.library-main-header p {
+  margin: 0;
+  color: #d1fae5;
+}
+
+.library-back-link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 10px 14px;
+  border-radius: 10px;
+  white-space: nowrap;
+}
+
+.library-tabs {
+  background: white;
+  display: flex;
+  gap: 12px;
+  padding: 12px 32px;
+  overflow-x: auto;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.library-tab {
+  color: #047857;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 14px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.library-tab:hover {
+  background: #ecfdf5;
+}
+
+.library-tab.active {
+  background: #047857;
+  color: white;
+}
+
+.library-content {
+  padding: 24px;
+}
+
+.library-card {
+  background: white;
+  padding: 24px;
+  border-radius: 18px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+}
+
+.library-card h2 {
+  margin-top: 0;
+}
+
+.library-filter-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.library-filter-row input,
+.library-filter-row select,
+.library-form input,
+.library-form textarea,
+.library-section-header select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #bbb;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.library-form {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.library-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  background: #047857;
+  color: white;
+  padding: 10px 14px;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #065f46;
+}
+
+button:disabled {
+  background: #999;
+  cursor: not-allowed;
+}
+
+.library-secondary-btn {
+  background: #6b7280;
+}
+
+.library-secondary-btn:hover {
+  background: #4b5563;
+}
+
+.library-warning-btn {
+  background: #f59e0b;
+}
+
+.library-warning-btn:hover {
+  background: #d97706;
+}
+
+.library-danger-btn {
+  background: #dc2626;
+}
+
+.library-danger-btn:hover {
+  background: #b91c1c;
+}
+
+.library-return-btn {
+  background: #2563eb;
+}
+
+.library-return-btn:hover {
+  background: #1d4ed8;
+}
+
+.library-message {
+  color: #047857;
+  font-weight: bold;
+  margin-top: 16px;
+}
+
+.library-empty-box {
+  background: #f7f7f7;
+  padding: 24px;
+  border-radius: 14px;
+  color: #666;
+  text-align: center;
+}
+
+.library-borrow-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.library-book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.library-book-card {
+  background: #f8fbfa;
+  border-radius: 18px;
+  padding: 16px;
+  border: 2px solid transparent;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.library-book-card.selected {
+  border-color: #047857;
+  background: #ecfdf5;
+}
+
+.library-book-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 14px;
+  background: #ddd;
+}
+
+.library-book-card h3 {
+  margin: 6px 0 0;
+  color: #064e3b;
+}
+
+.library-book-card p {
+  margin: 0;
+  color: #555;
+}
+
+.library-book-card span {
+  display: inline-block;
+  width: fit-content;
+  background: #d1fae5;
+  color: #065f46;
+  padding: 5px 9px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.library-book-card strong {
+  color: #047857;
+}
+
+.library-selected-book {
+  background: #ecfdf5;
+  padding: 16px;
+  border-radius: 14px;
+}
+
+.library-selected-book p {
+  margin-bottom: 0;
+  font-weight: bold;
+  color: #047857;
+}
+
+.library-ticket {
+  margin-top: 24px;
+  background: #ecfdf5;
+  border-radius: 18px;
+  padding: 24px;
+  text-align: center;
+}
+
+.library-ticket span {
+  display: block;
+  color: #555;
+  font-weight: bold;
+}
+
+.library-ticket strong {
+  display: block;
+  color: #047857;
+  font-size: 40px;
+  letter-spacing: 2px;
+  margin: 8px 0;
+}
+
+.library-admin-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.library-request-list,
+.library-small-book-list {
+  display: grid;
+  gap: 14px;
+}
+
+.library-request-card,
+.library-small-book-card,
+.library-history-card {
+  background: #f8fbfa;
+  padding: 18px;
+  border-radius: 16px;
+}
+
+.library-card-header,
+.library-section-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.library-card-header h3 {
+  margin: 0;
+  color: #047857;
+}
+
+.library-action-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.library-status {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.library-status.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.library-status.approved {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.library-status.released {
+  background: #ede9fe;
+  color: #5b21b6;
+}
+
+.library-status.returned {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.library-status.declined,
+.library-status.cancelled,
+.library-status.overdue {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.library-availability {
+  margin-top: auto;
+  padding: 8px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.library-availability.available {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.library-availability.unavailable {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.library-subtitle {
+  margin-top: 28px;
+}
+
+.library-history-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 18px;
+}
+
+@media (max-width: 900px) {
+  .library-main-header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px 16px;
+  }
+
+  .library-tabs {
+    padding: 10px 16px;
+  }
+
+  .library-content {
+    padding: 16px;
+  }
+
+  .library-filter-row,
+  .library-borrow-layout,
+  .library-admin-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .library-card-header,
+  .library-section-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .library-section-header select {
+    width: 100%;
+  }
+
+  .library-ticket strong {
+    font-size: 32px;
+  }
+}

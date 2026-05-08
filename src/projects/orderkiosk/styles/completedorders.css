@@ -1,0 +1,156 @@
+.completed-page {
+  width: min(100%, 1200px);
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.completed-hero {
+  background: white;
+  padding: 28px 24px;
+  border-radius: 18px;
+  margin-bottom: 24px;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.completed-hero h1 {
+  margin: 0 0 10px;
+}
+
+.completed-hero p {
+  margin: 0;
+  color: #555;
+}
+
+.completed-empty-card {
+  background: white;
+  padding: 36px;
+  border-radius: 18px;
+  text-align: center;
+  color: #555;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.completed-empty-card h2 {
+  margin-top: 0;
+}
+
+.completed-orders-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 20px;
+}
+
+.completed-order-card {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.completed-order-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 14px;
+}
+
+.completed-order-header span {
+  color: #666;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.completed-order-header h2 {
+  margin: 4px 0 0;
+  color: #d71920;
+  letter-spacing: 2px;
+}
+
+.completed-status {
+  background: #d4edda;
+  color: #155724;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+.completed-order-meta {
+  margin: 14px 0;
+  color: #555;
+}
+
+.completed-order-meta p {
+  margin: 6px 0;
+}
+
+.completed-items {
+  display: grid;
+  gap: 10px;
+}
+
+.completed-item {
+  display: grid;
+  grid-template-columns: 54px minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+}
+
+.completed-item img {
+  width: 54px;
+  height: 54px;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #eee;
+}
+
+.completed-item p {
+  margin: 4px 0 0;
+  color: #666;
+}
+
+.completed-total {
+  margin-top: 16px;
+  background: #fff3cd;
+  border-radius: 14px;
+  padding: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.completed-total span {
+  color: #666;
+  font-weight: bold;
+}
+
+.completed-total strong {
+  color: #d71920;
+  font-size: 24px;
+}
+
+@media (max-width: 768px) {
+  .completed-page {
+    padding: 14px;
+  }
+
+  .completed-orders-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .completed-order-header {
+    flex-direction: column;
+  }
+
+  .completed-item {
+    grid-template-columns: 48px minmax(0, 1fr);
+  }
+
+  .completed-item > strong {
+    grid-column: 2;
+  }
+}

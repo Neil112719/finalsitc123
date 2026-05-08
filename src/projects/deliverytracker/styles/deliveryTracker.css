@@ -1,0 +1,376 @@
+.dt-app {
+  width: 100%;
+}
+
+.dt-section-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.dt-section-heading h2 {
+  margin: 0 0 6px;
+  font-size: 1.7rem;
+  color: #0f172a;
+}
+
+.dt-section-heading p {
+  margin: 0;
+  color: #64748b;
+}
+
+.dt-count-card {
+  min-width: 110px;
+  background: #ccfbf1;
+  border: 1px solid #99f6e4;
+  color: #0f766e;
+  border-radius: 18px;
+  padding: 14px;
+  text-align: center;
+}
+
+.dt-count-card span {
+  display: block;
+  font-size: 1.7rem;
+  font-weight: 800;
+}
+
+.dt-count-card small {
+  font-weight: 700;
+}
+
+.dt-form {
+  margin-bottom: 22px;
+}
+
+.dt-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.dt-form label {
+  display: grid;
+  gap: 7px;
+  font-weight: 800;
+  color: #334155;
+}
+
+.dt-full {
+  grid-column: 1 / -1;
+}
+
+.dt-form input,
+.dt-form select,
+.dt-form textarea,
+.dt-controls input,
+.dt-controls select,
+.dt-track-form input {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 12px 14px;
+  font: inherit;
+  outline: none;
+  background: white;
+}
+
+.dt-form input:focus,
+.dt-form textarea:focus,
+.dt-controls input:focus,
+.dt-controls select:focus,
+.dt-track-form input:focus {
+  border-color: #0f766e;
+  box-shadow: 0 0 0 4px rgba(15, 118, 110, 0.12);
+}
+
+.dt-form-message {
+  margin: 14px 0;
+  font-weight: 800;
+  color: #0f766e;
+}
+
+.dt-submit-btn,
+.dt-btn {
+  border: none;
+  border-radius: 12px;
+  padding: 11px 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.dt-submit-btn {
+  background: #0f766e;
+  color: white;
+  margin-top: 14px;
+}
+
+.dt-submit-btn:hover,
+.dt-btn:hover {
+  transform: translateY(-1px);
+}
+
+.dt-controls {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.dt-rider-controls {
+  grid-template-columns: 1fr 220px;
+}
+
+.dt-history-controls {
+  grid-template-columns: 220px;
+}
+
+.dt-delivery-list {
+  display: grid;
+  gap: 18px;
+}
+
+.dt-delivery-card,
+.dt-track-card {
+  border: 1px solid #99f6e4;
+  border-radius: 22px;
+  padding: 20px;
+  background: white;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.dt-delivery-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.dt-tracking-code {
+  display: inline-block;
+  background: #ccfbf1;
+  color: #0f766e;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.dt-delivery-card h3,
+.dt-track-card h3 {
+  margin: 0 0 8px;
+  color: #0f172a;
+}
+
+.dt-delivery-card p,
+.dt-track-card p {
+  margin: 0;
+  color: #475569;
+}
+
+.dt-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px 14px;
+  margin: 18px 0;
+  padding: 16px;
+  background: #f0fdfa;
+  border-radius: 16px;
+}
+
+.dt-info-grid p {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.dt-action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.dt-btn-status {
+  background: #0f766e;
+  color: white;
+}
+
+.dt-btn-danger {
+  background: #dc2626;
+  color: white;
+}
+
+.dt-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 900;
+  font-size: 0.78rem;
+  white-space: nowrap;
+}
+
+.dt-status.pending {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.dt-status.picked-up {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.dt-status.in-transit {
+  background: #ccfbf1;
+  color: #0f766e;
+}
+
+.dt-status.delivered {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.dt-status.failed-delivery,
+.dt-status.cancelled {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.dt-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.dt-summary-card {
+  background: #f0fdfa;
+  border: 1px solid #99f6e4;
+  border-radius: 18px;
+  padding: 18px;
+  text-align: center;
+}
+
+.dt-summary-card span {
+  display: block;
+  font-size: 2rem;
+  font-weight: 900;
+  color: #0f766e;
+}
+
+.dt-summary-card small {
+  color: #475569;
+  font-weight: 800;
+}
+
+.dt-receipt {
+  margin-top: 14px;
+  background: #f0fdfa;
+  border: 1px solid #99f6e4;
+  border-radius: 16px;
+  padding: 16px;
+  display: grid;
+  gap: 4px;
+}
+
+.dt-receipt span {
+  color: #475569;
+  font-weight: 700;
+}
+
+.dt-receipt strong {
+  color: #0f766e;
+  font-size: 1.6rem;
+}
+
+.dt-track-form {
+  display: grid;
+  grid-template-columns: 1fr 160px;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.dt-progress {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin: 18px 0;
+}
+
+.dt-progress-step {
+  background: #f1f5f9;
+  color: #64748b;
+  border-radius: 999px;
+  padding: 10px;
+  text-align: center;
+  font-weight: 800;
+}
+
+.dt-progress-step.active {
+  background: #0f766e;
+  color: white;
+}
+
+.dt-empty-state {
+  border: 2px dashed #99f6e4;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  color: #64748b;
+}
+
+.dt-empty-state h3 {
+  margin: 0 0 8px;
+  color: #0f172a;
+}
+
+.dt-table-wrap {
+  overflow-x: auto;
+}
+
+.dt-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1100px;
+}
+
+.dt-table th,
+.dt-table td {
+  padding: 13px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  vertical-align: top;
+}
+
+.dt-table th {
+  background: #f0fdfa;
+  color: #0f766e;
+}
+
+@media (max-width: 900px) {
+  .dt-section-heading,
+  .dt-delivery-top {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .dt-form-grid,
+  .dt-rider-controls,
+  .dt-history-controls,
+  .dt-info-grid,
+  .dt-track-form {
+    grid-template-columns: 1fr;
+  }
+
+  .dt-summary-grid,
+  .dt-progress {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dt-btn,
+  .dt-submit-btn {
+    width: 100%;
+  }
+}

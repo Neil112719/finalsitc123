@@ -1,0 +1,403 @@
+.hd-app {
+  width: 100%;
+}
+
+.hd-section-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.hd-section-heading h2 {
+  margin: 0 0 6px;
+  font-size: 1.7rem;
+  color: #0f172a;
+}
+
+.hd-section-heading p {
+  margin: 0;
+  color: #64748b;
+}
+
+.hd-count-card {
+  min-width: 110px;
+  background: #ccfbf1;
+  border: 1px solid #99f6e4;
+  color: #0f766e;
+  border-radius: 18px;
+  padding: 14px;
+  text-align: center;
+}
+
+.hd-count-card span {
+  display: block;
+  font-size: 1.7rem;
+  font-weight: 800;
+}
+
+.hd-count-card small {
+  font-weight: 700;
+}
+
+.hd-form {
+  max-width: 900px;
+}
+
+.hd-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.hd-form label,
+.hd-staff-fields label {
+  display: grid;
+  gap: 7px;
+  font-weight: 800;
+  color: #334155;
+}
+
+.hd-full {
+  grid-column: 1 / -1;
+}
+
+.hd-form input,
+.hd-form select,
+.hd-form textarea,
+.hd-controls input,
+.hd-controls select,
+.hd-staff-fields input,
+.hd-staff-fields textarea {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 12px 14px;
+  font: inherit;
+  outline: none;
+  background: white;
+}
+
+.hd-form input:focus,
+.hd-form select:focus,
+.hd-form textarea:focus,
+.hd-controls input:focus,
+.hd-controls select:focus,
+.hd-staff-fields input:focus,
+.hd-staff-fields textarea:focus {
+  border-color: #0f766e;
+  box-shadow: 0 0 0 4px rgba(15, 118, 110, 0.12);
+}
+
+.hd-form-message {
+  margin: 14px 0;
+  font-weight: 800;
+  color: #0f766e;
+}
+
+.hd-submit-btn,
+.hd-btn {
+  border: none;
+  border-radius: 12px;
+  padding: 11px 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.hd-submit-btn {
+  background: #0f766e;
+  color: white;
+  margin-top: 14px;
+}
+
+.hd-submit-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.hd-submit-btn:hover,
+.hd-btn:hover {
+  transform: translateY(-1px);
+}
+
+.hd-ticket-receipt {
+  margin-top: 14px;
+  background: #f0fdfa;
+  border: 1px solid #99f6e4;
+  border-radius: 16px;
+  padding: 16px;
+  display: grid;
+  gap: 4px;
+}
+
+.hd-ticket-receipt span {
+  color: #475569;
+  font-weight: 700;
+}
+
+.hd-ticket-receipt strong {
+  color: #0f766e;
+  font-size: 1.6rem;
+}
+
+.hd-controls {
+  display: grid;
+  grid-template-columns: 1fr 190px 190px;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.hd-history-controls {
+  grid-template-columns: 220px 220px;
+}
+
+.hd-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.hd-summary-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 18px;
+  text-align: center;
+}
+
+.hd-summary-card span {
+  display: block;
+  font-size: 2rem;
+  font-weight: 900;
+  color: #0f766e;
+}
+
+.hd-summary-card small {
+  color: #475569;
+  font-weight: 800;
+}
+
+.hd-empty-state {
+  border: 2px dashed #cbd5e1;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  color: #64748b;
+}
+
+.hd-empty-state h3 {
+  margin: 0 0 8px;
+  color: #0f172a;
+}
+
+.hd-ticket-list {
+  display: grid;
+  gap: 18px;
+}
+
+.hd-ticket-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 22px;
+  padding: 20px;
+  background: white;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.hd-ticket-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.hd-ticket-code {
+  display: inline-block;
+  background: #ccfbf1;
+  color: #0f766e;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.hd-ticket-card h3 {
+  margin: 0 0 8px;
+  color: #0f172a;
+}
+
+.hd-ticket-card p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.hd-badge-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+.hd-status,
+.hd-priority {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 900;
+  font-size: 0.78rem;
+  white-space: nowrap;
+}
+
+.hd-status.open {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.hd-status.in-progress {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.hd-status.resolved {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.hd-status.cancelled {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.hd-status.closed {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.hd-priority.low {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.hd-priority.medium {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.hd-priority.high {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.hd-priority.urgent {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.hd-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px 14px;
+  margin: 18px 0;
+  padding: 16px;
+  background: #f8fafc;
+  border-radius: 16px;
+}
+
+.hd-info-grid p {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.hd-staff-fields {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.hd-action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hd-btn-progress {
+  background: #f59e0b;
+  color: white;
+}
+
+.hd-btn-success {
+  background: #16a34a;
+  color: white;
+}
+
+.hd-btn-warning {
+  background: #ea580c;
+  color: white;
+}
+
+.hd-btn-secondary {
+  background: #475569;
+  color: white;
+}
+
+.hd-btn-danger {
+  background: #dc2626;
+  color: white;
+}
+
+.hd-table-wrap {
+  overflow-x: auto;
+}
+
+.hd-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1100px;
+}
+
+.hd-table th,
+.hd-table td {
+  padding: 13px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  vertical-align: top;
+}
+
+.hd-table th {
+  background: #f8fafc;
+  color: #334155;
+}
+
+@media (max-width: 900px) {
+  .hd-section-heading,
+  .hd-ticket-top {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hd-form-grid,
+  .hd-controls,
+  .hd-history-controls,
+  .hd-info-grid,
+  .hd-staff-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .hd-summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hd-badge-stack {
+    align-items: flex-start;
+  }
+
+  .hd-btn,
+  .hd-submit-btn {
+    width: 100%;
+  }
+}
